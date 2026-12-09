@@ -468,6 +468,8 @@
         <div class="rangeset">
           <div class="rangem"></div>
           <select name="menu_input" class="range_select push">
+            <option>冬課題①</option>
+            <option>冬課題②</option>
             <option>12/7~</option>
             <option>12/14~</option>
             <option>ALL</option>
@@ -512,6 +514,8 @@
         <div class="optionset">
           <div class="optionm"></div>
           <select name="menu_input" class="option_select push">
+            <option>冬課題①</option>
+            <option>冬課題②</option>
             <option>12/7~</option>
             <option>12/14~</option>
             <option>ALL</option>
@@ -1529,6 +1533,12 @@
         } else if (range_select.value === "12/7~") {
           range_start.value = 1198;
           range_end.value = 1298;
+        } else if (range_select.value === "冬課題①") {
+          range_start.value = 302;
+          range_end.value = 1000;
+        } else if (range_select.value === "冬課題②") {
+          range_start.value = 1001;
+          range_end.value = 1400;
         }
         option_start.value = range_start.value;
         option_end.value = range_end.value;
@@ -1651,6 +1661,12 @@
         } else if (option_select.value === "12/7~") {
           option_start.value = 1198;
           option_end.value = 1298;
+        } else if (option_select.value === "冬課題①") {
+          option_start.value = 302;
+          option_end.value = 1000;
+        } else if (option_select.value === "冬課題②") {
+          option_start.value = 1001;
+          option_end.value = 1400;
         }
         next.classList.add("notclick");
         o1.classList.remove("notclick");
